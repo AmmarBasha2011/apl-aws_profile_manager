@@ -1,0 +1,20 @@
+{
+  "name": "aws_profile_manager",
+  "package": "aws-profile-manager",
+  "version": "1.0.0",
+  "title": "مكتبة aws_profile_manager للغة APL",
+  "description": "مكتبة aws_profile_manager للغة APL. كلمات عربية للغة APL تلف حزمة aws_profile_manager.",
+  "entry": "aws_profile_manager_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aws-profile-manager"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aws_profile_manager"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aws_profile_manager"
+}
