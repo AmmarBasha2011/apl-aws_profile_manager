@@ -1,3 +1,5 @@
+Last updated: 2026-12-19
+
 # مكتبة aws_profile_manager للغة APL
 
 مكتبة aws_profile_manager للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aws_profile_manager`.
